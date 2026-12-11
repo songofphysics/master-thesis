@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvqnn"
+version = "0.1.0"
+description = "Continuous-variable quantum neural networks and quantum-inspired classical twins, simulated in a truncated Fock space with PyTorch"
+requires-python = ">=3.10"
+# Exact versions are pinned in requirements.txt; these are the lower bounds.
+dependencies = ["torch>=2.4", "numpy>=1.26", "matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]

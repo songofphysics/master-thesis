@@ -1,0 +1,12 @@
+# Exact versions for this project (Python 3.12 or 3.13).
+#
+# PyTorch is listed for completeness, but setup.sh installs it on its own
+# from PyTorch's package index, choosing the build that fits the computer:
+#   NVIDIA GPU:  pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+#   CPU only:    pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+# The CUDA 12.6 build is the newest that still runs on GTX 10xx (Pascal) cards;
+# PyTorch stops publishing it from version 2.15, so keep torch at 2.14.x.
+torch==2.14.1
+numpy==2.5.5
+matplotlib==3.11.2
+pytest==9.2.0
